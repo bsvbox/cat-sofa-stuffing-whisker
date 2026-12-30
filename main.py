@@ -21,7 +21,9 @@ def main():
     except OSError:
         out = "entry.jpg"
     shutil.copyfile(SOURCE, out)
-    print(f"wrote {out} {os.path.getsize(out)} bytes")
+    size = os.path.getsize(out)
+    assert 250_000 <= size <= 600_000, size
+    print(f"wrote {out} {size} bytes")
 
 
 if __name__ == "__main__":
