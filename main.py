@@ -5,7 +5,7 @@ Writes the single entry image shipped in this repository to
 /output/entry.jpg. The orange tabby sits beside the teal sofa with
 wide innocent eyes and a tuft of stuffing on its whisker, while the
 clawed armrest, cat-shaped dent, fur, stuffing, and toppled cushion
-tell the real story. No text, no collage.
+tell the real story. One image only, no text, no collage, no panels.
 """
 import os
 import shutil
